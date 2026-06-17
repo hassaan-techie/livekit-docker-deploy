@@ -1,6 +1,6 @@
-# LiveKit Voice Agent Deployment
+# LiveKit Voice Agent Stack
 
-Self-hosted **LiveKit Server** + **AI Voice Agent** stack, ready to deploy on [Coolify](https://coolify.io) or any Docker-based platform.
+Self-hosted **LiveKit Server** + **AI Voice Agent** deployed with Docker Compose. Works on any VPS, cloud provider, or platform like [Coolify](https://coolify.io), [Dokploy](https://dokploy.com), or plain Docker.
 
 ---
 
@@ -137,13 +137,27 @@ python usage_analytics.py
 
 ---
 
-## Deploying on Coolify
+## Deployment Options
+
+### Docker Compose (Any VPS / Local)
+
+```bash
+docker compose up -d
+```
+
+### Coolify
 
 1. Push this repo to GitHub
 2. In Coolify, create a new **Docker Compose** resource
 3. Connect your GitHub repository
 4. Set the environment variables from `.env.example`
 5. Deploy — Coolify handles the rest
+
+### Other Platforms
+
+- **Dokploy** — Import as a Docker Compose template
+- **Railway** — Use the `docker-compose.yml` with environment variables
+- **AWS/GCP/Azure** — Deploy to any VM with Docker installed
 
 ---
 

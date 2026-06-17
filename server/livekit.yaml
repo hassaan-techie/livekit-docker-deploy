@@ -1,6 +1,6 @@
 # ============================================
 # LiveKit Server Configuration
-# Self-hosted on Coolify with Redis backend
+# Self-hosted with Redis backend
 # ============================================
 
 port: 7880
