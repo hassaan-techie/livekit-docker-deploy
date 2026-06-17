@@ -161,6 +161,35 @@ docker compose up -d
 
 ---
 
+## Multi-App Setup (One LiveKit Server, Many Clients)
+
+If you run multiple applications against the same LiveKit server, all clients share the **same API key and secret** defined in `server/livekit.yaml`.
+
+**Flow:**
+
+```
+┌─────────────────┐      ┌─────────────────┐      ┌─────────────────┐
+│   Your App #1   │      │   Your App #2   │      │  Voice Agent    │
+│  (React/Web/etc)│      │  (Mobile/etc)   │      │  (this repo)    │
+└────────┬────────┘      └────────┬────────┘      └────────┬────────┘
+         │                          │                          │
+         └──────────────────────────┼──────────────────────────┘
+                                    │
+                         ┌──────────▼──────────┐
+                         │   LiveKit Server    │
+                         │  (server/livekit.yaml)
+                         │  keys: app: <secret>│
+                         └─────────────────────┘
+```
+
+1. **Set the keys once** in `server/livekit.yaml` (pick a strong secret)
+2. **Distribute the same key/secret** to every app or backend that connects
+3. **Each app generates tokens** for its own users — the server doesn't care which app the user came from
+
+**Token generation happens in your backend**, not in this repo. See `backend-examples/` for Node.js and Python token servers.
+
+---
+
 ## Customization
 
 - **Agent behavior** — Edit `agents/agent.py` to change the agent's personality, tools, or LLM model
