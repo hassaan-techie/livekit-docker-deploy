@@ -1,0 +1,73 @@
+# ============================================
+# LiveKit Server Configuration
+# Self-hosted on Coolify with Redis backend
+# ============================================
+
+port: 7880
+log_level: info
+
+# Redis configuration for session management
+redis:
+  address: redis:6379
+  db: 0
+
+# ============================================
+# API Keys
+# Generate secure keys: openssl rand -base64 32
+# ============================================
+keys:
+  # Main API key for your application
+  app: app_secret_key_change_me
+
+  # Admin key - full access for management
+  admin: admin_secret_key_change_me
+
+# ============================================
+# RTC (Real-Time Communication) Settings
+# ============================================
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 60000
+  use_external_ip: true
+  
+  stun_servers:
+    - server: stun.l.google.com:19302
+    - server: stun.cloudflare.com:3478
+
+# ============================================
+# TURN server configuration
+# ============================================
+turn:
+  enabled: true
+  domain: ${TURN_DOMAIN:-}
+  tls_port: 3478
+
+# ============================================
+# Room configuration
+# ============================================
+room:
+  auto_create: true
+  enabled_codecs:
+    - mime: audio/opus
+    - mime: video/vp8
+    - mime: video/h264
+  empty_timeout: 300
+  departure_timeout: 20
+
+# ============================================
+# Webhooks - Receive LiveKit events
+# Uncomment and configure for your backend
+# ============================================
+# webhook:
+#   api_key: admin
+#   urls:
+#     - https://your-app.com/webhooks/livekit
+
+# ============================================
+# Monitoring (optional - Prometheus metrics)
+# ============================================
+# prometheus_port: 6789
+
+# Development mode (set to false for production)
+development: false

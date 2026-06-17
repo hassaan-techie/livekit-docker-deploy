@@ -1,0 +1,80 @@
+version: "3.8"
+
+services:
+  # ============================================
+  # LiveKit Server (WebRTC SFU)
+  # ============================================
+  livekit-server:
+    image: livekit/livekit-server:v1.8
+    command: --config /etc/livekit.yaml
+    restart: unless-stopped
+    networks:
+      - livekit-network
+    ports:
+      - "7880:7880"
+      - "7881:7881/tcp"
+      - "3478:3478/udp"
+      - "50000-60000:50000-60000/udp"
+    volumes:
+      - ./server/livekit.yaml:/etc/livekit.yaml:ro
+    environment:
+      - LIVEKIT_CONFIG=${LIVEKIT_CONFIG:-}
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:7880"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  # ============================================
+  # Redis (session management)
+  # ============================================
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    networks:
+      - livekit-network
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ============================================
+  # AI Voice Agent
+  # ============================================
+  voice-agent:
+    build:
+      context: ./agents
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    networks:
+      - livekit-network
+    environment:
+      - LIVEKIT_URL=ws://livekit-server:7880
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY:-app}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET:-app_secret_key_change_me}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - DEEPGRAM_API_KEY=${DEEPGRAM_API_KEY}
+      - CARTESIA_API_KEY=${CARTESIA_API_KEY}
+    depends_on:
+      livekit-server:
+        condition: service_healthy
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  livekit-network:
+    driver: bridge
+
+volumes:
+  redis-data:
