@@ -8,7 +8,7 @@ Self-hosted **LiveKit Server** + **AI Voice Agent** deployed with Docker Compose
 
 ```
 livekit-coolify-deploy/
-├── docker-compose.yml          # Single compose for the full stack
+├── docker-compose.yaml         # Single compose for the full stack
 ├── .env.example                # Environment variables template
 │
 ├── server/
@@ -156,7 +156,7 @@ docker compose up -d
 ### Other Platforms
 
 - **Dokploy** — Import as a Docker Compose template
-- **Railway** — Use the `docker-compose.yml` with environment variables
+- **Railway** — Use the `docker-compose.yaml` with environment variables
 - **AWS/GCP/Azure** — Deploy to any VM with Docker installed
 
 ---
