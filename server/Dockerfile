@@ -1,8 +1,8 @@
 FROM livekit/livekit-server:v1.8
 
-COPY server/livekit.yaml /etc/livekit.yaml
+COPY server/entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
 
 EXPOSE 7880 7881
 
-ENTRYPOINT ["/livekit-server"]
-CMD ["--config", "/etc/livekit.yaml"]
+ENTRYPOINT ["/entrypoint.sh"]

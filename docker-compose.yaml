@@ -16,6 +16,8 @@ services:
       - "7881:7881/tcp"
     environment:
       - LIVEKIT_CONFIG=${LIVEKIT_CONFIG:-}
+      - LIVEKIT_API_KEY=${LIVEKIT_API_KEY:-app}
+      - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
     depends_on:
       redis:
         condition: service_healthy
