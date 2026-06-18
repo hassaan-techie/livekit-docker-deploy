@@ -2,9 +2,17 @@
 LiveKit General-Purpose Agent
 A versatile AI voice assistant that works for any project or use case.
 Joins any room regardless of prefix.
+
+This agent requires the following environment variables:
+  - LIVEKIT_URL, LIVEKIT_API_KEY, LIVEKIT_API_SECRET
+  - OPENAI_API_KEY, DEEPGRAM_API_KEY, CARTESIA_API_KEY
+
+If AI service keys are not set, the agent will log a warning and exit cleanly.
 """
 
 import logging
+import os
+import sys
 from datetime import datetime
 
 from livekit.agents import (
@@ -15,10 +23,31 @@ from livekit.agents import (
     function_tool,
     get_job_context,
 )
-from livekit.plugins import openai, deepgram, cartesia, silero
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("general-agent")
+
+# Check if required AI keys are available
+OPENAI_KEY = os.getenv("OPENAI_API_KEY", "")
+DEEPGRAM_KEY = os.getenv("DEEPGRAM_API_KEY", "")
+CARTESIA_KEY = os.getenv("CARTESIA_API_KEY", "")
+
+AI_KEYS_MISSING = not all([OPENAI_KEY, DEEPGRAM_KEY, CARTESIA_KEY])
+
+if AI_KEYS_MISSING:
+    logger.warning("=" * 60)
+    logger.warning("AI Voice Agent: Missing API keys — agent will not start.")
+    logger.warning("Required variables:")
+    logger.warning("  - OPENAI_API_KEY")
+    logger.warning("  - DEEPGRAM_API_KEY")
+    logger.warning("  - CARTESIA_API_KEY")
+    logger.warning("Set these in Coolify Environment Variables to enable the agent.")
+    logger.warning("=" * 60)
+    # Keep the container alive but don't run the agent worker
+    # This prevents the crash loop while allowing the user to add keys later
+else:
+    # Only import plugins when keys are present
+    from livekit.plugins import openai, deepgram, cartesia, silero
 
 
 @function_tool()
@@ -32,7 +61,7 @@ async def get_current_time():
 async def calculate(expression: str):
     """
     Calculate a mathematical expression.
-    
+
     Args:
         expression: Math expression (e.g., '2 + 2 * 5')
     """
@@ -48,7 +77,7 @@ async def calculate(expression: str):
 async def lookup_weather(location: str):
     """
     Look up weather for a location.
-    
+
     Args:
         location: City or location name
     """
@@ -64,7 +93,7 @@ async def lookup_weather(location: str):
 async def create_note(title: str, content: str, category: str = "general"):
     """
     Create a note or record important information.
-    
+
     Args:
         title: Note title
         content: Note content
@@ -84,7 +113,7 @@ async def create_note(title: str, content: str, category: str = "general"):
 async def summarize_conversation(messages: str):
     """
     Summarize the conversation so far.
-    
+
     Args:
         messages: Key points from the conversation
     """
@@ -96,7 +125,7 @@ async def summarize_conversation(messages: str):
 
 class GeneralAgent(Agent):
     """A versatile AI voice assistant for any use case."""
-    
+
     def __init__(self):
         super().__init__(
             instructions="""You are a friendly and helpful AI voice assistant.
@@ -129,27 +158,42 @@ Remember: Your goal is to be a helpful, reliable assistant for whatever the user
 
 async def entrypoint(ctx):
     """Entry point for general-purpose agent worker."""
+    if AI_KEYS_MISSING:
+        logger.error("Cannot start agent: AI API keys are not configured.")
+        logger.error("Add OPENAI_API_KEY, DEEPGRAM_API_KEY, and CARTESIA_API_KEY to your environment.")
+        # Sleep to keep container alive for potential restart with keys
+        while True:
+            await asyncio.sleep(3600)
+
     logger.info("General agent starting...")
-    
+
     job_ctx = get_job_context()
     room_name = job_ctx.room.name
-    
+
     logger.info(f"Joining room: {room_name}")
-    
+
     session = AgentSession(
         vad=silero.VAD.load(),
         stt=deepgram.STT(),
         llm=openai.LLM(model="gpt-4o-mini"),
         tts=cartesia.TTS(),
     )
-    
+
     agent = GeneralAgent()
     await session.start(agent=agent, room=job_ctx.room)
     logger.info(f"General agent active in room: {room_name}")
 
 
 if __name__ == "__main__":
-    cli.run_app(WorkerOptions(
-        entrypoint_fnc=entrypoint,
-        worker_type="room",
-    ))
+    if AI_KEYS_MISSING:
+        logger.info("Agent running in standby mode (no AI keys configured).")
+        logger.info("Add API keys and restart the container to activate the voice agent.")
+        # Keep container alive indefinitely
+        import time
+        while True:
+            time.sleep(3600)
+    else:
+        cli.run_app(WorkerOptions(
+            entrypoint_fnc=entrypoint,
+            worker_type="room",
+        ))
