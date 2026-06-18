@@ -1,0 +1,422 @@
+2026-Jun-18 04:35:38
+2026/06/18 04:35:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:35:47
+[GIN] 2026/06/18 - 04:35:47 | 200 |      95.689µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:35:49
+2026/06/18 04:35:49 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:35:49
+2026/06/18 04:35:49 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:35:58
+[GIN] 2026/06/18 - 04:35:58 | 200 |     191.886µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:36:02
+2026/06/18 04:36:02 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:02
+2026/06/18 04:36:02 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:09
+[GIN] 2026/06/18 - 04:36:09 | 200 |      47.838µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:36:14
+2026/06/18 04:36:14 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:14
+2026/06/18 04:36:14 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:17
+[2026-06-18 04:36:17] Pushing to [http://host.docker.internal:8000/api/v1/sentinel/push]
+2026-Jun-18 04:36:19
+[GIN] 2026/06/18 - 04:36:19 | 200 |      35.806µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:36:26
+2026/06/18 04:36:26 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:26
+2026/06/18 04:36:26 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:28
+2026/06/18 04:36:28 Error inspecting container 346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:30
+[GIN] 2026/06/18 - 04:36:30 | 200 |      52.277µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:36:38
+2026/06/18 04:36:38 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:38
+2026/06/18 04:36:38 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:38
+2026/06/18 04:36:38 Error inspecting container 30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:38
+2026/06/18 04:36:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:36:40
+[GIN] 2026/06/18 - 04:36:40 | 200 |     262.929µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:36:50
+2026/06/18 04:36:50 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:50
+2026/06/18 04:36:50 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:36:51
+[GIN] 2026/06/18 - 04:36:51 | 200 |       96.99µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:01
+[GIN] 2026/06/18 - 04:37:01 | 200 |      49.061µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:02
+2026/06/18 04:37:02 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:02
+2026/06/18 04:37:02 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:12
+[GIN] 2026/06/18 - 04:37:12 | 200 |      54.942µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:14
+2026/06/18 04:37:14 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:14
+2026/06/18 04:37:14 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:17
+[2026-06-18 04:37:17] Pushing to [http://host.docker.internal:8000/api/v1/sentinel/push]
+2026-Jun-18 04:37:22
+[GIN] 2026/06/18 - 04:37:22 | 200 |     250.887µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:26
+2026/06/18 04:37:26 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:26
+2026/06/18 04:37:26 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:28
+2026/06/18 04:37:28 Error inspecting container 346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:33
+[GIN] 2026/06/18 - 04:37:33 | 200 |      46.147µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:38
+2026/06/18 04:37:38 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:38
+2026/06/18 04:37:38 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:38
+2026/06/18 04:37:38 Error inspecting container 30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:38
+2026/06/18 04:37:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:37:43
+[GIN] 2026/06/18 - 04:37:43 | 200 |      36.707µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:37:49
+2026/06/18 04:37:49 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:49
+2026/06/18 04:37:49 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:37:55
+[GIN] 2026/06/18 - 04:37:55 | 200 |     962.249µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:01
+2026/06/18 04:38:01 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:01
+2026/06/18 04:38:01 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:05
+[GIN] 2026/06/18 - 04:38:05 | 200 |     129.471µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:15
+2026/06/18 04:38:15 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:15
+2026/06/18 04:38:15 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:16
+[GIN] 2026/06/18 - 04:38:16 | 200 |     308.343µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:17
+[2026-06-18 04:38:17] Pushing to [http://host.docker.internal:8000/api/v1/sentinel/push]
+2026-Jun-18 04:38:26
+[GIN] 2026/06/18 - 04:38:26 | 200 |      38.141µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:28
+2026/06/18 04:38:27 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:28
+2026/06/18 04:38:28 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:28
+2026/06/18 04:38:28 Error inspecting container 346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:37
+[GIN] 2026/06/18 - 04:38:37 | 200 |      35.767µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:38
+2026/06/18 04:38:38 Error inspecting container 30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:38
+2026/06/18 04:38:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:38:40
+2026/06/18 04:38:40 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:40
+2026/06/18 04:38:40 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:48
+[GIN] 2026/06/18 - 04:38:48 | 200 |     122.858µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:38:51
+2026/06/18 04:38:51 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:51
+2026/06/18 04:38:51 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:38:58
+[GIN] 2026/06/18 - 04:38:58 | 200 |     245.196µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:04
+2026/06/18 04:39:04 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:04
+2026/06/18 04:39:04 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:09
+[GIN] 2026/06/18 - 04:39:09 | 200 |      38.822µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:16
+2026/06/18 04:39:16 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:16
+2026/06/18 04:39:16 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:17
+[2026-06-18 04:39:17] Pushing to [http://host.docker.internal:8000/api/v1/sentinel/push]
+2026-Jun-18 04:39:19
+[GIN] 2026/06/18 - 04:39:19 | 200 |     101.379µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:27
+2026/06/18 04:39:27 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:27
+2026/06/18 04:39:27 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:28
+2026/06/18 04:39:28 Error inspecting container 346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:30
+[GIN] 2026/06/18 - 04:39:30 | 200 |      37.821µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:38
+2026/06/18 04:39:38 Error inspecting container 30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:38
+2026/06/18 04:39:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:39:40
+2026/06/18 04:39:40 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:40
+2026/06/18 04:39:40 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:40
+[GIN] 2026/06/18 - 04:39:40 | 200 |     149.267µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:51
+[GIN] 2026/06/18 - 04:39:51 | 200 |     126.685µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:39:53
+2026/06/18 04:39:53 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:39:53
+2026/06/18 04:39:53 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:02
+[GIN] 2026/06/18 - 04:40:02 | 200 |      41.637µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:40:04
+2026/06/18 04:40:04 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:04
+2026/06/18 04:40:04 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:13
+[GIN] 2026/06/18 - 04:40:13 | 200 |      40.555µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:40:16
+2026/06/18 04:40:16 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:16
+2026/06/18 04:40:16 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:17
+[2026-06-18 04:40:17] Pushing to [http://host.docker.internal:8000/api/v1/sentinel/push]
+2026-Jun-18 04:40:23
+[GIN] 2026/06/18 - 04:40:23 | 200 |     162.111µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:40:28
+2026/06/18 04:40:28 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:28
+2026/06/18 04:40:28 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:28
+2026/06/18 04:40:28 Error inspecting container 346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:34
+[GIN] 2026/06/18 - 04:40:34 | 200 |     192.769µs |       127.0.0.1 | GET      "/api/health"
+2026-Jun-18 04:40:38
+2026/06/18 04:40:38 Error inspecting container 30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/json": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:38
+2026/06/18 04:40:38 Warning: Skipped 2 out of 28 containers due to inspection errors
+2026-Jun-18 04:40:41
+2026/06/18 04:40:41 Error getting container stats for li4edr4yl8kzxm41wrn102zr: Get "http://localhost/containers/30c3f2445494632a8464b7369d6465d7824f13d82f4fd373cabeed36b45f7d09/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:41
+2026/06/18 04:40:41 Error getting container stats for livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972: Get "http://localhost/containers/346f9a1ce440559733a297e26e88bd7bfc220cc258920e18d001e7ad5f958efb/stats?stream=false": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+2026-Jun-18 04:40:44
+[GIN] 2026/06/18 - 04:40:44 | 200 |      40.215µs |       127.0.0.1 | GET      "/api/health"
+
+
+2026-Jun-18 04:18:13.355140
+Docker 29.5.3 with BuildKit and Buildx detected on deployment server (localhost).
+2026-Jun-18 04:18:13.374185
+Starting deployment of livekit-docker-deploy:main-dnwxew3urva5qy1iet7r7qyw to localhost.
+2026-Jun-18 04:18:13.955578
+Preparing container with helper image: ghcr.io/coollabsio/coolify-helper:1.0.14
+2026-Jun-18 04:18:19.734297
+----------------------------------------
+2026-Jun-18 04:18:19.804383
+Importing hassaan-techie/livekit-docker-deploy:main (commit sha 54bb5b8a8309c3e871ee41889c3ef873e2aad2e2) to /artifacts/li4edr4yl8kzxm41wrn102zr.
+2026-Jun-18 04:18:29.541042
+Added 7 ARG declarations to Dockerfile for service voice-agent.
+2026-Jun-18 04:18:29.565885
+Pulling & building required images.
+2026-Jun-18 04:18:30.377245
+Adding build arguments to Docker Compose build command.
+2026-Jun-18 04:21:28.836054
+Removing old containers.
+2026-Jun-18 04:21:32.943674
+Starting new application.
+2026-Jun-18 04:21:36.227599
+livekit-server Pulling
+2026-Jun-18 04:21:38.311416
+f18232174bc9 Pulling fs layer
+2026-Jun-18 04:21:38.311416
+ddd116333169 Pulling fs layer
+2026-Jun-18 04:21:38.555275
+ddd116333169 Downloading [>                                                  ]  16.38kB/27.64MB
+2026-Jun-18 04:21:38.672677
+ddd116333169 Downloading [=====>                                             ]  3.146MB/27.64MB
+2026-Jun-18 04:21:38.761503
+ddd116333169 Downloading [=======>                                           ]  4.194MB/27.64MB
+2026-Jun-18 04:21:38.857235
+ddd116333169 Downloading [==================>                                ]  10.49MB/27.64MB
+2026-Jun-18 04:21:38.857235
+f18232174bc9 Download complete
+2026-Jun-18 04:21:38.878083
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:38.955606
+ddd116333169 Downloading [===============================>                   ]  17.62MB/27.64MB
+2026-Jun-18 04:21:38.973302
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.050262
+ddd116333169 Downloading [===========================================>       ]  24.12MB/27.64MB
+2026-Jun-18 04:21:39.072707
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.169133
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.248882
+ddd116333169 Download complete
+2026-Jun-18 04:21:39.266336
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.363468
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.453181
+62102a016093 Download complete
+2026-Jun-18 04:21:39.471500
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.558604
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:21:39.656510
+f18232174bc9 Pull complete
+2026-Jun-18 04:21:39.680401
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:39.764134
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:39.862242
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:39.962588
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.072849
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.157453
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.274814
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.357044
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.469654
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.564513
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.657814
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:21:40.756390
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:21:40.859961
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:21:40.962605
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:21:41.078312
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:21:41.158927
+ddd116333169 Pull complete
+2026-Jun-18 04:21:41.204495
+livekit-server Pulled
+2026-Jun-18 04:21:41.360869
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Creating
+2026-Jun-18 04:21:41.761747
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Created
+2026-Jun-18 04:21:41.761747
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Creating
+2026-Jun-18 04:21:42.416225
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Created
+2026-Jun-18 04:21:42.416225
+Container voice-agent-dnwxew3urva5qy1iet7r7qyw-041827317249  Creating
+2026-Jun-18 04:21:42.593134
+Container voice-agent-dnwxew3urva5qy1iet7r7qyw-041827317249  Created
+2026-Jun-18 04:21:42.657287
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Starting
+2026-Jun-18 04:21:43.290286
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Started
+2026-Jun-18 04:21:43.290286
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Waiting
+2026-Jun-18 04:21:48.795137
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Healthy
+2026-Jun-18 04:21:48.795137
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Starting
+2026-Jun-18 04:26:41.509912
+========================================
+2026-Jun-18 04:26:41.552307
+Deployment failed: Command execution failed (exit code 255): docker exec li4edr4yl8kzxm41wrn102zr bash -c 'COOLIFY_BRANCH='\''main'\'' COOLIFY_RESOURCE_UUID=dnwxew3urva5qy1iet7r7qyw  docker compose --env-file /artifacts/li4edr4yl8kzxm41wrn102zr/.env --project-name dnwxew3urva5qy1iet7r7qyw --project-directory /artifacts/li4edr4yl8kzxm41wrn102zr -f /artifacts/li4edr4yl8kzxm41wrn102zr/docker-compose.yaml up -d'
+2026-Jun-18 04:26:41.552307
+Error:  livekit-server Pulling
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Pulling fs layer
+2026-Jun-18 04:26:41.552307
+ddd116333169 Pulling fs layer
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [>                                                  ]  16.38kB/27.64MB
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [=====>                                             ]  3.146MB/27.64MB
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [=======>                                           ]  4.194MB/27.64MB
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [==================>                                ]  10.49MB/27.64MB
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Download complete
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [===============================>                   ]  17.62MB/27.64MB
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Downloading [===========================================>       ]  24.12MB/27.64MB
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Download complete
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+62102a016093 Download complete
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+f18232174bc9 Pull complete
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 1 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Extracting 2 s
+2026-Jun-18 04:26:41.552307
+ddd116333169 Pull complete
+2026-Jun-18 04:26:41.552307
+livekit-server Pulled
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Creating
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Created
+2026-Jun-18 04:26:41.552307
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Creating
+2026-Jun-18 04:26:41.552307
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Created
+2026-Jun-18 04:26:41.552307
+Container voice-agent-dnwxew3urva5qy1iet7r7qyw-041827317249  Creating
+2026-Jun-18 04:26:41.552307
+Container voice-agent-dnwxew3urva5qy1iet7r7qyw-041827317249  Created
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Starting
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Started
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Waiting
+2026-Jun-18 04:26:41.552307
+Container redis-dnwxew3urva5qy1iet7r7qyw-041827270428  Healthy
+2026-Jun-18 04:26:41.552307
+Container livekit-server-dnwxew3urva5qy1iet7r7qyw-041827250972  Starting
