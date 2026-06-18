@@ -29,8 +29,8 @@ rtc:
   tcp_port: 7881
   port_range_start: 50000
   port_range_end: 60000
-  use_external_ip: true
-  
+  use_external_ip: false
+
   stun_servers:
     - server: stun.l.google.com:19302
     - server: stun.cloudflare.com:3478
@@ -39,7 +39,7 @@ rtc:
 # TURN server configuration
 # ============================================
 turn:
-  enabled: true
+  enabled: false
   domain: ${TURN_DOMAIN:-}
   tls_port: 3478
 

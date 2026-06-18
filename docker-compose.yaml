@@ -13,8 +13,6 @@ services:
     ports:
       - "7880:7880"
       - "7881:7881/tcp"
-      - "3478:3478/udp"
-      - "50000-60000:50000-60000/udp"
     volumes:
       - ./server/livekit.yaml:/etc/livekit.yaml:ro
     environment:
@@ -65,7 +63,7 @@ services:
       - CARTESIA_API_KEY=${CARTESIA_API_KEY}
     depends_on:
       livekit-server:
-        condition: service_healthy
+        condition: service_started
     logging:
       driver: "json-file"
       options:
