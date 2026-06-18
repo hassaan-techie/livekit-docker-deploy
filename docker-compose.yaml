@@ -5,16 +5,15 @@ services:
   # LiveKit Server (WebRTC SFU)
   # ============================================
   livekit-server:
-    image: livekit/livekit-server:v1.8
-    command: --config /etc/livekit.yaml
+    build:
+      context: .
+      dockerfile: ./server/Dockerfile
     restart: unless-stopped
     networks:
       - livekit-network
     ports:
       - "7880:7880"
       - "7881:7881/tcp"
-    volumes:
-      - ./server/livekit.yaml:/etc/livekit.yaml:ro
     environment:
       - LIVEKIT_CONFIG=${LIVEKIT_CONFIG:-}
     depends_on:
