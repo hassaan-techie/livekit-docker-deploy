@@ -19,7 +19,7 @@ rtc:
   tcp_port: 7881
   port_range_start: 50000
   port_range_end: 60000
-  use_external_ip: false
+  use_external_ip: true
   stun_servers:
     - stun.l.google.com:19302
     - stun.cloudflare.com:3478
